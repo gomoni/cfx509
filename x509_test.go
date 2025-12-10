@@ -16,7 +16,6 @@ import (
 	"crypto/rsa"
 	_ "crypto/sha256"
 	_ "crypto/sha512"
-	"crypto/x509/pkix"
 	"encoding/asn1"
 	"encoding/base64"
 	"encoding/gob"
@@ -35,6 +34,8 @@ import (
 	"strings"
 	"testing"
 	"time"
+
+	"github.com/gomoni/cfx509/pkix"
 )
 
 func TestParsePKCS1PrivateKey(t *testing.T) {

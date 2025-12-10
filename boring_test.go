@@ -12,12 +12,13 @@ import (
 	"crypto/internal/boring/fipstls"
 	"crypto/rand"
 	"crypto/rsa"
-	"crypto/x509/pkix"
 	"fmt"
 	"math/big"
 	"strings"
 	"testing"
 	"time"
+
+	"github.com/gomoni/cfx509/pkix"
 )
 
 const (

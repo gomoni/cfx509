@@ -29,7 +29,6 @@ import (
 	"crypto/elliptic"
 	"crypto/rsa"
 	"crypto/sha1"
-	"crypto/x509/pkix"
 	"encoding/asn1"
 	"encoding/pem"
 	"errors"
@@ -49,6 +48,7 @@ import (
 	_ "crypto/sha512"
 
 	"github.com/gomoni/cfx509/internal/godebug"
+	"github.com/gomoni/cfx509/pkix"
 
 	circlPki "github.com/cloudflare/circl/pki"
 	circlSign "github.com/cloudflare/circl/sign"

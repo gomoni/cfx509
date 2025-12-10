@@ -7,7 +7,6 @@ package x509
 import (
 	"bytes"
 	"crypto"
-	"crypto/x509/pkix"
 	"errors"
 	"fmt"
 	"net"
@@ -18,6 +17,8 @@ import (
 	"strings"
 	"time"
 	"unicode/utf8"
+
+	"github.com/gomoni/cfx509/pkix"
 )
 
 type InvalidReason int

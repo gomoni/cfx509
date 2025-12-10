@@ -11,12 +11,13 @@ package main
 
 import (
 	"crypto/rand"
-	"crypto/x509"
-	"crypto/x509/pkix"
 	"encoding/pem"
 	"math/big"
 	"strings"
 	"time"
+
+	x509 "github.com/gomoni/cfx509"
+	"github.com/gomoni/cfx509/pkix"
 )
 
 func main() {
